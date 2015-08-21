@@ -1,15 +1,15 @@
-## Getting up and running with Vivadesk local development
+## Getting up and running with local development
 
 ##### Notes:
 
 * This is a working document, it will be updated with latest changes as they're made and new steps included.
-* If a step lists `[Inside the vagrant box]` in its step, it's assumed you're within the `/var/www/vivadesk` directory inside the vagrant box (`vagrant ssh`) unless otherwise stated.
+* If a step lists `[Inside the vagrant box]` in its step, it's assumed you're within the `/var/www/{$appname}` directory inside the vagrant box (`vagrant ssh`) unless otherwise stated. (where `{$appname}` is the name of the application you're working on.
 
 ### Pre-requisites:
 
 * Install [Ansible](http://www.ansible.com/home) (however you wish to install it is fine, [homebrew](http://brew.sh/) is a nice way to install things on OS X though)
 * Install [vagrant](https://www.vagrantup.com/) & [virtualbox](https://www.virtualbox.org/)
-* Add the following line to your `/etc/hosts` file: `192.168.33.99 vivadesk.dev www.vivadesk.dev` _(note: at the time of writing, ansible / vagrant doesn't update the hosts file on the host machine automatically, but it is possible with ansible or a vagrant plugin)_
+* Add the following line to your `/etc/hosts` file: `192.168.33.99 {$appname}.dev www.{$appname}.dev` _(note: at the time of writing, ansible / vagrant doesn't update the hosts file on the host machine automatically, but it is possible with ansible or a vagrant plugin)_
 
 ### To get vagrant up and running
 
