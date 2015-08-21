@@ -40,5 +40,5 @@ One this is done, running selenium is as simple as running the command `selenium
 
 #### Running Tests:
 
-* [Inside the vagrant box] Run `php bin/phpspec run -p dev-virtualbox` to run the behat tests with the correct profile (that uses selenium) _note: this can take a while as there's lots of browser emulation and interface interaction to do if you run the whole suite._
+* [Inside the vagrant box] Run `php bin/behat -p dev-virtualbox` to run the behat tests with the correct profile (that uses selenium) _note: this can take a while as there's lots of browser emulation and interface interaction to do if you run the whole suite._
 * [Inside the vagrant box] Run `php bin/phpspec` to run the phpspec test suite
