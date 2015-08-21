@@ -3,7 +3,7 @@
 ##### Notes:
 
 * This is a working document, it will be updated with latest changes as they're made and new steps included.
-* If a step lists `[Inside the vagrant box]` in its step, it's assumed you're within the `/var/www/{$appname}` directory inside the vagrant box (`vagrant ssh`) unless otherwise stated. (where `{$appname}` is the name of the application you're working on.
+* If a step lists `[Inside the vagrant box]` in its step, it's assumed you're within the `/var/www/{$appname}` directory inside the vagrant box (`vagrant ssh`) unless otherwise stated. (where `{$appname}` is the name of the application you're working on)
 
 ### Pre-requisites:
 
@@ -19,6 +19,9 @@
   * If you ever need to re-provision the box, you can run `vagrant provision` if the box is currently running and it'll re-provision it, or `vagrant up --provision` if it's not currently running.
 * Run `vagrant ssh` to SSH into the box.
 
+### Running the required services
+
+// TODO 
 
 ### Setup the Database
 
